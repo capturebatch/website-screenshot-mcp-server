@@ -1,0 +1,15 @@
+{
+  "name": "capturebatch",
+  "displayName": "CaptureBatch",
+  "version": "1.0.0",
+  "description": "Screenshot many web pages at once, repeat saved lists on a schedule and browse a dated history of every page, through the hosted CaptureBatch MCP server.",
+  "author": {
+    "name": "CaptureBatch",
+    "email": "hello@capturebatch.com"
+  },
+  "homepage": "https://capturebatch.com",
+  "repository": "https://github.com/capturebatch/website-screenshot-mcp-server",
+  "license": "MIT",
+  "keywords": ["screenshots", "website screenshots", "full page", "batch", "scheduled", "mcp"],
+  "logo": "logo.png"
+}
