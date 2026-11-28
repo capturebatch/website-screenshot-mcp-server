@@ -4,7 +4,7 @@
 
 [![CaptureBatch MCP connector](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch) [![mcptry](https://mcptry.com/badge/com.capturebatch/capturebatch)](https://mcptry.com/servers/com.capturebatch/capturebatch)
 
-[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_CaptureBatch-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=capturebatch&config=%7B%22type%22:%22http%22%2C%22url%22:%22https://mcp.capturebatch.com/mcp%22%7D) [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=capturebatch&config=eyJ1cmwiOiJodHRwczovL21jcC5jYXB0dXJlYmF0Y2guY29tL21jcCJ9)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_CaptureBatch-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=capturebatch&config=%7B%22type%22:%22http%22%2C%22url%22:%22https://mcp.capturebatch.com/mcp%22%7D) [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=capturebatch&config=eyJ1cmwiOiJodHRwczovL21jcC5jYXB0dXJlYmF0Y2guY29tL21jcCJ9) [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=capturebatch&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.capturebatch.com%2Fmcp%22%7D)
 
 **CaptureBatch is a hosted MCP server for website screenshots.** Connect it to Claude, ChatGPT, Cursor or any MCP client, then ask your assistant to screenshot a list of pages at once, save the list as a collection, capture it every day, week or month, and look back through a dated history of every page for 12 months.
 
@@ -13,6 +13,8 @@ Nothing to install, no API key and no code. Desktop and mobile, full page or vie
 - **Server URL:** `https://mcp.capturebatch.com/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
 - **Website:** https://capturebatch.com
 - **Docs:** https://capturebatch.com/docs
+- **Support:** hello@capturebatch.com · https://capturebatch.com/support
+- **Privacy policy:** https://capturebatch.com/privacy · **Terms:** https://capturebatch.com/terms
 - **Claude directory:** https://claude.ai/directory/capturebatch
 - **Glama:** https://glama.ai/mcp/connectors/com.capturebatch/capturebatch
 - **Pricing:** $15 a month for 2,000 captures. 7-day free trial, card required: your card is charged $15 when the trial ends, then every month, unless you cancel first. Cancel anytime from Billing in your account. https://capturebatch.com/pricing
