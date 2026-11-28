@@ -2,7 +2,7 @@
   "name": "capturebatch",
   "displayName": "CaptureBatch",
   "version": "1.0.0",
-  "description": "Screenshot many web pages at once, repeat saved lists on a schedule and browse a dated history of every page, through the hosted CaptureBatch MCP server.",
+  "description": "Screenshot many web pages at once, repeat saved lists on a schedule and browse a dated history of every page, through the hosted CaptureBatch MCP server. The plugin is free, but using it needs a CaptureBatch account: a 7-day trial that needs a card, then a paid plan ($15 a month).",
   "author": {
     "name": "CaptureBatch",
     "email": "hello@capturebatch.com"
@@ -10,6 +10,13 @@
   "homepage": "https://capturebatch.com",
   "repository": "https://github.com/capturebatch/website-screenshot-mcp-server",
   "license": "MIT",
-  "keywords": ["screenshots", "website screenshots", "full page", "batch", "scheduled", "mcp"],
+  "keywords": [
+    "screenshots",
+    "website screenshots",
+    "full page",
+    "batch",
+    "scheduled",
+    "mcp"
+  ],
   "logo": "logo.png"
 }
