@@ -41,7 +41,7 @@ If a tool says the account is not ready, call `get_account_status` and give the 
 
 - One address on one device is one capture; a failed capture is reported with its reason and not counted. 2,000 captures a month.
 - A batch or collection holds up to 100 addresses. For a longer list, save several collections with the same schedule.
-- Only public pages: sign-in pages, private network addresses and captcha walls are refused or shown as a visitor sees them. Cookie banners are not removed.
+- Only public pages: sign-in pages, private network addresses and captcha walls are refused or shown as a visitor sees them. Captures started from the assistant keep cookie banners, except runs of a collection whose owner ticked Hide cookie banners in the dashboard; banners are hidden, never accepted or refused.
 - Captures are kept for 12 months and then deleted automatically.
 - Not included: a public screenshot API, visual change alerts, signed-in pages, custom scripts and video capture.
 

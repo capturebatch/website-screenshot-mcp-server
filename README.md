@@ -126,6 +126,7 @@ Any client that supports remote Streamable HTTP servers with OAuth works. [`exam
 - A batch or collection holds up to 100 addresses. For a longer list, save it as several collections with the same schedule: 200 addresses is two collections of 100, captured at the same hour.
 - At most 2 captures at a time of any one site and 30 captures a minute per account, so a batch cannot flood a site. Full-page captures stop at 15,000 pixels tall; a PDF stops at 50 pages.
 - Only public pages can be captured: pages behind a sign-in, private network addresses and captcha walls are refused or shown as a visitor would see them.
+- Cookie banners stay in captures unless the batch or collection has "Hide cookie banners" ticked in the dashboard: the banners of supported consent tools are then hidden, never accepted or refused. Captures started from an assistant keep banners, except runs of a collection with that option on.
 - Captures are kept for 12 months and then deleted automatically, with their files and ZIP downloads.
 - Not included: a public screenshot API, visual change alerts, signed-in pages, custom scripts and video capture.
 
