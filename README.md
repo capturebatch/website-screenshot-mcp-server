@@ -10,6 +10,8 @@
 
 Nothing to install, no API key and no code. Desktop and mobile, full page or viewport, PNG or PDF, and one ZIP per run.
 
+**This repository and the plugins built from it are free (MIT), but using the server needs a CaptureBatch account on a paid plan:** a 7-day free trial that needs a card, then $15 a month.
+
 - **Server URL:** `https://mcp.capturebatch.com/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
 - **Website:** https://capturebatch.com
 - **Docs:** https://capturebatch.com/docs
