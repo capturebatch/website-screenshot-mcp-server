@@ -2,7 +2,9 @@
 
 <img src="logo.png" alt="CaptureBatch" width="96" align="right">
 
-[![CaptureBatch MCP connector](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch)
+[![CaptureBatch MCP connector](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch) [![mcptry](https://mcptry.com/badge/com.capturebatch/capturebatch)](https://mcptry.com/servers/com.capturebatch/capturebatch)
+
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_CaptureBatch-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=capturebatch&config=%7B%22type%22:%22http%22%2C%22url%22:%22https://mcp.capturebatch.com/mcp%22%7D) [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=capturebatch&config=eyJ1cmwiOiJodHRwczovL21jcC5jYXB0dXJlYmF0Y2guY29tL21jcCJ9)
 
 **CaptureBatch is a hosted MCP server for website screenshots.** Connect it to Claude, ChatGPT, Cursor or any MCP client, then ask your assistant to screenshot a list of pages at once, save the list as a collection, capture it every day, week or month, and look back through a dated history of every page for 12 months.
 
