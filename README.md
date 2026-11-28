@@ -2,6 +2,8 @@
 
 <img src="logo.png" alt="CaptureBatch" width="96" align="right">
 
+[![CaptureBatch MCP connector](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.capturebatch/capturebatch)
+
 **CaptureBatch is a hosted MCP server for website screenshots.** Connect it to Claude, ChatGPT, Cursor or any MCP client, then ask your assistant to screenshot a list of pages at once, save the list as a collection, capture it every day, week or month, and look back through a dated history of every page for 12 months.
 
 Nothing to install, no API key and no code. Desktop and mobile, full page or viewport, PNG or PDF, and one ZIP per run.
@@ -10,6 +12,7 @@ Nothing to install, no API key and no code. Desktop and mobile, full page or vie
 - **Website:** https://capturebatch.com
 - **Docs:** https://capturebatch.com/docs
 - **Claude directory:** https://claude.ai/directory/capturebatch
+- **Glama:** https://glama.ai/mcp/connectors/com.capturebatch/capturebatch
 - **Pricing:** $15 a month for 2,000 captures. 7-day free trial, card required: your card is charged $15 when the trial ends, then every month, unless you cancel first. Cancel anytime from Billing in your account. https://capturebatch.com/pricing
 
 > The server runs at the URL above, so this repository has no server code to build. It holds client configs and a small script that walks the server's OAuth discovery.
