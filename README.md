@@ -103,6 +103,21 @@ Add [`configs/vscode.json`](configs/vscode.json) to `.vscode/mcp.json`:
 
 Any client that supports remote Streamable HTTP servers with OAuth works. [`examples/oauth-discovery.sh`](examples/oauth-discovery.sh) prints the protected-resource and authorization-server metadata the client reads to sign in.
 
+### Clients that only run local (stdio) servers
+
+[`capturebatch-mcp`](npm/) is a small launcher that starts [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) against the hosted server; the first run opens your browser to sign in. Needs Node.js 20 or later.
+
+```json
+{
+  "mcpServers": {
+    "capturebatch": {
+      "command": "npx",
+      "args": ["-y", "capturebatch-mcp"]
+    }
+  }
+}
+```
+
 ## Limits
 
 - One address on one device is one capture, and a capture that fails is reported with its reason and not counted. 2,000 captures a month.

@@ -1,0 +1,50 @@
+{
+  "name": "capturebatch-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.capturebatch/capturebatch",
+  "description": "CaptureBatch MCP server for Claude Desktop, Cursor, VS Code and any stdio MCP client: screenshots of many web pages at once, repeated on a schedule, with a dated 12-month history. Connects the hosted server with OAuth sign-in in the browser.",
+  "type": "module",
+  "bin": {
+    "capturebatch-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "screenshot",
+    "website-screenshot",
+    "full-page-screenshot",
+    "bulk-screenshots",
+    "scheduled-screenshots",
+    "web-archive",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://capturebatch.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/capturebatch/website-screenshot-mcp-server.git",
+    "directory": "npm"
+  },
+  "bugs": "https://github.com/capturebatch/website-screenshot-mcp-server/issues",
+  "license": "MIT",
+  "author": "CaptureBatch (https://capturebatch.com)"
+}
