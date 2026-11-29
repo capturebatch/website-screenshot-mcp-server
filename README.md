@@ -10,7 +10,7 @@
 
 Nothing to install, no API key and no code. Desktop and mobile, full page or viewport, PNG or PDF, and one ZIP per run.
 
-**This repository and the plugins built from it are free (MIT), but using the server needs a CaptureBatch account on a paid plan:** a 7-day free trial that needs a card, then $15 a month.
+**This repository and the plugins built from it are free (MIT). Using the server needs a CaptureBatch account:** a free plan of 50 captures a month with no card, or the paid plan at $15 a month after a 7-day trial that needs a card.
 
 - **Server URL:** `https://mcp.capturebatch.com/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
 - **Website:** https://capturebatch.com
@@ -19,7 +19,7 @@ Nothing to install, no API key and no code. Desktop and mobile, full page or vie
 - **Privacy policy:** https://capturebatch.com/privacy · **Terms:** https://capturebatch.com/terms
 - **Claude directory:** https://claude.ai/directory/capturebatch
 - **Glama:** https://glama.ai/mcp/connectors/com.capturebatch/capturebatch
-- **Pricing:** $15 a month for 2,000 captures. 7-day free trial, card required: your card is charged $15 when the trial ends, then every month, unless you cancel first. Cancel anytime from Billing in your account. https://capturebatch.com/pricing
+- **Pricing:** free for 50 captures a month, no card (3 collections, 1 on a schedule). The paid plan is $15 a month for 2,000 captures, with a 7-day free trial that needs a card: your card is charged $15 when the trial ends, then every month, unless you cancel first. Cancel anytime from Billing in your account. https://capturebatch.com/pricing
 
 > The server runs at the URL above, so this repository has no server code to build. It holds client configs and a small script that walks the server's OAuth discovery.
 

@@ -15,6 +15,6 @@ Most clients (Claude, ChatGPT, Cursor, VS Code, Claude Code) connect to the remo
 }
 ```
 
-Needs Node.js 20 or later and a CaptureBatch account ($15 a month for 2,000 captures, after a 7-day free trial that needs a card; the card is charged when the trial ends unless you cancel from Billing in your account).
+Needs Node.js 20 or later and a CaptureBatch account: free for 50 captures a month with no card, or $15 a month for 2,000 captures after a 7-day free trial that needs a card (the card is charged when the trial ends unless you cancel from Billing in your account).
 
 Source: https://github.com/capturebatch/website-screenshot-mcp-server/tree/main/npm. Support: hello@capturebatch.com.
