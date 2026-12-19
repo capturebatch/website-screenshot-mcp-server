@@ -1,6 +1,6 @@
 {
   "name": "capturebatch-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "com.capturebatch/capturebatch",
   "description": "CaptureBatch MCP server for Claude Desktop, Cursor, VS Code and any stdio MCP client: screenshots of many web pages at once, repeated on a schedule, with a dated 12-month history. Connects the hosted server with OAuth sign-in in the browser.",
   "type": "module",

@@ -2,7 +2,7 @@
   "name": "capturebatch",
   "displayName": "CaptureBatch",
   "version": "1.0.0",
-  "description": "Screenshot many web pages at once, repeat saved lists on a schedule and browse a dated history of every page, through the hosted CaptureBatch MCP server. The plugin is free; using it needs a CaptureBatch account: a free plan of 50 captures a month with no card, or the paid plan ($15 a month after a 7-day trial that needs a card).",
+  "description": "Capture public pages, schedule screenshots and keep a 12-month history. The plugin is free and requires a CaptureBatch account. Start free with 50 captures a month and no card. The paid plan includes 2,000 captures for $29 a month plus any tax, charged at checkout when you subscribe and then monthly. Cancel anytime from Billing. No trial.",
   "author": {
     "name": "CaptureBatch",
     "email": "hello@capturebatch.com"

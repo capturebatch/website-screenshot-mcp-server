@@ -8,9 +8,9 @@
 
 **CaptureBatch is a hosted MCP server for website screenshots.** Connect it to Claude, ChatGPT, Cursor or any MCP client, then ask your assistant to screenshot a list of pages at once, save the list as a collection, capture it every day, week or month, and look back through a dated history of every page for 12 months.
 
-Nothing to install, no API key and no code. Desktop and mobile, full page or viewport, PNG or PDF, and one ZIP per run.
+Nothing to install, no API key and no code. Desktop and mobile, full-page or viewport PNGs, or A4 PDFs, and one ZIP per run.
 
-**This repository and the plugins built from it are free (MIT). Using the server needs a CaptureBatch account:** a free plan of 50 captures a month with no card, or the paid plan at $15 a month after a 7-day trial that needs a card.
+**This repository and its plugins are free (MIT).** The hosted server requires a CaptureBatch account. Start free with 50 captures a month and no card. The paid plan includes 2,000 captures for $29 a month plus any tax, charged at checkout when you subscribe and then monthly. Cancel anytime from Billing. No trial.
 
 - **Server URL:** `https://mcp.capturebatch.com/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
 - **Website:** https://capturebatch.com
@@ -19,7 +19,7 @@ Nothing to install, no API key and no code. Desktop and mobile, full page or vie
 - **Privacy policy:** https://capturebatch.com/privacy · **Terms:** https://capturebatch.com/terms
 - **Claude directory:** https://claude.ai/directory/capturebatch
 - **Glama:** https://glama.ai/mcp/connectors/com.capturebatch/capturebatch
-- **Pricing:** free for 50 captures a month, no card (3 collections, 1 on a schedule). The paid plan is $15 a month for 2,000 captures, with a 7-day free trial that needs a card: your card is charged $15 when the trial ends, then every month, unless you cancel first. Cancel anytime from Billing in your account. https://capturebatch.com/pricing
+- **[Pricing](https://capturebatch.com/pricing)** includes a free plan with three collections and one active schedule.
 
 > The server runs at the URL above, so this repository has no server code to build. It holds client configs and a small script that walks the server's OAuth discovery.
 
@@ -27,11 +27,11 @@ Nothing to install, no API key and no code. Desktop and mobile, full page or vie
 
 | Tool | What it does | Try asking |
 |---|---|---|
-| `capture_urls` | Captures up to 100 public pages, or a saved collection, as one run: desktop, mobile or both, full page or viewport, PNG or PDF | "Take full-page desktop and mobile screenshots of these 12 pages." |
-| `create_collection` | Saves a named list of up to 100 pages with its capture settings | "Save our pricing pages as a collection called Competitor pricing." |
+| `capture_urls` | Captures up to 200 public pages (100 on the free plan), or a saved collection, as one run: desktop, mobile or both, full-page or viewport PNGs, or A4 PDFs | "Take full-page desktop and mobile screenshots of these 12 pages." |
+| `create_collection` | Saves a named list of up to 200 pages (100 on the free plan) with its capture settings | "Save our pricing pages as a collection called Competitor pricing." |
 | `update_collection` | Renames a collection, edits its pages or changes its settings | "Add https://example.com/plans to Competitor pricing and switch it to PDF." |
 | `list_collections` | Saved collections with their pages, settings and schedule | "Which collections are on a schedule?" |
-| `schedule_collection` | Captures a collection every day, week or month at an hour you choose (UTC); the account owner is emailed a link when each run finishes | "Capture Competitor pricing every Monday at 07:00 UTC." |
+| `schedule_collection` | Captures a collection every day, week or month at an hour you choose (UTC); the owner can receive a link when each run finishes | "Capture Competitor pricing every Monday at 07:00 UTC." |
 | `pause_schedule` | Stops a collection's scheduled captures; nothing is deleted | "Pause the schedule for Competitor pricing." |
 | `list_runs` | Recent runs with how many captures succeeded, failed or are pending | "How did this morning's runs go?" |
 | `get_run` | One run and every capture in it, with the reason for any failure | "Which pages failed in the last run, and why?" |
@@ -122,16 +122,15 @@ Any client that supports remote Streamable HTTP servers with OAuth works. [`exam
 
 ## Limits
 
-- One address on one device is one capture, and a capture that fails is reported with its reason and not counted. 2,000 captures a month.
-- A batch or collection holds up to 100 addresses. For a longer list, save it as several collections with the same schedule: 200 addresses is two collections of 100, captured at the same hour.
-- At most 2 captures at a time of any one site and 30 captures a minute per account, so a batch cannot flood a site. Full-page captures stop at 15,000 pixels tall; a PDF stops at 50 pages.
+- One address on one device is one capture, and a capture that fails is reported with its reason and not counted.
+- A batch or collection holds up to 200 public URLs on the paid plan or 100 on a free account. A batch must fit the remaining monthly allowance.
+- At most 2 captures at a time of any one site (1 on a free account) and 30 captures a minute per account, so a batch cannot flood a site. Full-page captures stop at 15,000 pixels tall; a PDF stops at 50 pages.
 - Only public pages can be captured: pages behind a sign-in, private network addresses and captcha walls are refused or shown as a visitor would see them.
 - Cookie banners stay in captures unless the batch or collection has "Hide cookie banners" ticked in the dashboard: the banners of supported consent tools are then hidden, never accepted or refused. Captures started from an assistant keep banners, except runs of a collection with that option on.
 - Captures are kept for 12 months and then deleted automatically, with their files and ZIP downloads.
-- Not included: a public screenshot API, visual change alerts, signed-in pages, custom scripts and video capture.
+- Scheduled PNGs can trigger visual change emails. Use the web app to choose change-only email, compare runs side by side and download a two-run evidence pack. PDFs do not trigger change alerts.
+- Not included: a public screenshot API, highlighted differences, signed-in pages, custom scripts and video capture.
 
 ## Support
 
 hello@capturebatch.com · https://capturebatch.com/support
-
-CaptureBatch is operated by Lalian Limited.
