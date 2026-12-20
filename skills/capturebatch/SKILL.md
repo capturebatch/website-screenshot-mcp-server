@@ -32,7 +32,7 @@ If a tool says the account is not ready, call `get_account_status` and give the 
 
 ## Scheduled visual checks
 
-For weekly checks, save a collection with `create_collection` and use `schedule_collection`. Five public pages on desktop and mobile use ten captures per run. A separate immediate run also counts. The first scheduled run establishes the baseline. Later runs compare matching PNGs and can email the pages that look different, at most daily. PDFs are never compared.
+For weekly checks, save a collection with `create_collection` and use `schedule_collection`. Five public pages on desktop and mobile use ten captures per run. A separate immediate run also counts. The first scheduled run establishes the baseline. Later runs compare matching PNGs and can email the pages that look different, at most daily. Change comparisons cover PNG captures.
 
 Use the web app to set change-only email, compare runs side by side or download a two-run evidence pack. The connector can download a single run as a ZIP. See https://capturebatch.com/scheduled-website-screenshots for a worked example.
 
