@@ -38,7 +38,7 @@
     "claude",
     "cursor"
   ],
-  "homepage": "https://capturebatch.com/docs",
+  "homepage": "https://capturebatch.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/capturebatch/website-screenshot-mcp-server.git",
@@ -48,3 +48,4 @@
   "license": "MIT",
   "author": "CaptureBatch (https://capturebatch.com)"
 }
+
