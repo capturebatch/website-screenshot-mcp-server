@@ -151,7 +151,7 @@ Any client that supports remote Streamable HTTP servers with OAuth works. [`exam
 
 ## What the plugin files do
 
-`plugin.json`, `mcp.json`, `gemini-extension.json`, `.cursor-plugin/` and `dev.kiro/` hold configuration only. They run no code on your machine, read no local files and install nothing.
+`plugin.json`, `mcp.json`, `.mcp.json`, `gemini-extension.json`, `.cursor-plugin/` and `dev.kiro/` hold configuration only. They run no code on your machine, read no local files and install nothing.
 
 - **Network:** tool calls go to `mcp.capturebatch.com`, and sign-in opens `mcp.capturebatch.com` and `app.capturebatch.com` in your browser. CaptureBatch's servers then open the public pages you ask for.
 - **Sign-in:** OAuth 2.1. Your client stores the token; the plugin holds no key.
