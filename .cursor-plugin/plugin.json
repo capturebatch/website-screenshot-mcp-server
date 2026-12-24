@@ -1,7 +1,7 @@
 {
   "name": "capturebatch",
   "displayName": "CaptureBatch",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Capture public pages, schedule screenshots and keep a 12-month history. The plugin is free and requires a CaptureBatch account. Start free with 50 captures a month and no card. The paid plan includes 2,000 captures for $29 a month plus any tax, charged at checkout when you subscribe and then monthly. Cancel anytime from Billing. No trial.",
   "author": {
     "name": "CaptureBatch",
@@ -18,5 +18,6 @@
     "scheduled",
     "mcp"
   ],
-  "logo": "logo.png"
+  "logo": "logo.png",
+  "mcpServers": "configs/cursor.json"
 }

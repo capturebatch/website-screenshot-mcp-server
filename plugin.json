@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "capturebatch",
+  "version": "1.1.0",
+  "description": "Take desktop and mobile screenshots of many public web pages at once, repeat them on a schedule, and look back through a dated 12-month history of every page.",
+  "author": {
+    "name": "CaptureBatch",
+    "email": "hello@capturebatch.com",
+    "url": "https://capturebatch.com"
+  },
+  "homepage": "https://capturebatch.com",
+  "repository": "https://github.com/capturebatch/website-screenshot-mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "screenshot",
+    "screenshots",
+    "website screenshot",
+    "full page screenshot",
+    "screenshot multiple urls",
+    "scheduled screenshots",
+    "website archive",
+    "website history",
+    "visual change",
+    "capturebatch"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "capturebatch": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "capturebatch",
+  "version": "1.1.0",
+  "description": "Take desktop and mobile screenshots of many public web pages at once, repeat them on a schedule, and look back through a dated 12-month history of every page.",
+  "mcpServers": {
+    "capturebatch": {
+      "type": "http",
+      "url": "https://mcp.capturebatch.com/mcp"
+    }
+  }
+}

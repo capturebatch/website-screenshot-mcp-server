@@ -101,6 +101,35 @@ Add [`configs/vscode.json`](configs/vscode.json) to `.vscode/mcp.json`:
 }
 ```
 
+### Kiro
+
+Open the Powers panel, choose **Add Custom Power**, then **Import power from GitHub** and paste `https://github.com/capturebatch/website-screenshot-mcp-server`. Or use the "Add to Kiro" button above for the MCP server alone.
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/capturebatch/website-screenshot-mcp-server
+```
+
+Then run `/mcp auth capturebatch` in Gemini CLI to sign in.
+
+### Hermes Agent
+
+```sh
+hermes plugins install capturebatch/website-screenshot-mcp-server
+hermes mcp login capturebatch
+```
+
+Hermes asks you before each call that captures pages or changes a collection or schedule.
+
+### The skill on its own
+
+```sh
+npx skills add capturebatch/website-screenshot-mcp-server
+```
+
+The skill tells an agent how to use the server's tools, so connect the server as well.
+
 ### Other MCP clients
 
 Any client that supports remote Streamable HTTP servers with OAuth works. [`examples/oauth-discovery.sh`](examples/oauth-discovery.sh) prints the protected-resource and authorization-server metadata the client reads to sign in.
@@ -119,6 +148,16 @@ Any client that supports remote Streamable HTTP servers with OAuth works. [`exam
   }
 }
 ```
+
+## What the plugin files do
+
+`plugin.json`, `mcp.json`, `gemini-extension.json`, `.cursor-plugin/` and `dev.kiro/` hold configuration only. They run no code on your machine, read no local files and install nothing.
+
+- **Network:** tool calls go to `mcp.capturebatch.com`, and sign-in opens `mcp.capturebatch.com` and `app.capturebatch.com` in your browser. CaptureBatch's servers then open the public pages you ask for.
+- **Sign-in:** OAuth 2.1. Your client stores the token; the plugin holds no key.
+- **What is kept:** the addresses you send and the captures made from them, for 12 months. See the [privacy policy](https://capturebatch.com/privacy).
+- **What it can change:** tools can start captures, save and edit collections, and start or pause schedules. Captures use your monthly allowance. No tool deletes anything or makes a payment.
+- **Tools** come from the hosted server, so they are not fixed by a version of this repository.
 
 ## Limits
 
