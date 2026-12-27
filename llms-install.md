@@ -33,4 +33,4 @@ The server uses OAuth 2.1 with PKCE. When the client first connects it asks you 
 
 Ask: "Check my CaptureBatch account status." Then ask: "Take a desktop screenshot of https://example.com with CaptureBatch and give me the link."
 
-The full tool list is in [README.md](README.md). Documentation: https://capturebatch.com/docs. Support: hello@capturebatch.com.
+The full tool list is in [README.md](README.md). Documentation: https://capturebatch.com/docs?ref=github-readme. Support: hello@capturebatch.com.

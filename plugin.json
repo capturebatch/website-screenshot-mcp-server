@@ -6,9 +6,9 @@
   "author": {
     "name": "CaptureBatch",
     "email": "hello@capturebatch.com",
-    "url": "https://capturebatch.com"
+    "url": "https://capturebatch.com/?ref=agent-plugin"
   },
-  "homepage": "https://capturebatch.com",
+  "homepage": "https://capturebatch.com/?ref=agent-plugin",
   "repository": "https://github.com/capturebatch/website-screenshot-mcp-server",
   "license": "MIT",
   "keywords": [

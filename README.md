@@ -13,13 +13,13 @@ Nothing to install, no API key and no code. Desktop and mobile, full-page or vie
 **This repository and its plugins are free (MIT).** The hosted server requires a CaptureBatch account. Start free with 50 captures a month and no card. The paid plan includes 2,000 captures for $29 a month plus any tax, charged at checkout when you subscribe and then monthly. Cancel anytime from Billing. No trial.
 
 - **Server URL:** `https://mcp.capturebatch.com/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
-- **Website:** https://capturebatch.com
-- **Docs:** https://capturebatch.com/docs
-- **Support:** hello@capturebatch.com · https://capturebatch.com/support
+- **Website:** https://capturebatch.com/?ref=github-readme
+- **Docs:** https://capturebatch.com/docs?ref=github-readme
+- **Support:** hello@capturebatch.com · https://capturebatch.com/support?ref=github-readme
 - **Privacy policy:** https://capturebatch.com/privacy · **Terms:** https://capturebatch.com/terms
 - **Claude directory:** https://claude.ai/directory/capturebatch
 - **Glama:** https://glama.ai/mcp/connectors/com.capturebatch/capturebatch
-- **[Pricing](https://capturebatch.com/pricing)** includes a free plan with three collections and one active schedule.
+- **[Pricing](https://capturebatch.com/pricing?ref=github-readme)** includes a free plan with three collections and one active schedule.
 
 > The server runs at the URL above, so this repository has no server code to build. It holds client configs and a small script that walks the server's OAuth discovery.
 
@@ -45,7 +45,7 @@ Schedules run on CaptureBatch's servers, so history builds up whether or not an 
 
 ## Connect
 
-1. Create an account at https://capturebatch.com.
+1. Create an account at https://capturebatch.com/?ref=github-readme.
 2. Add the server to your client with one of the guides below.
 3. Sign in in the browser and approve access. Your assistant never sees a password or key.
 4. Ask: "Is CaptureBatch ready to use?"
@@ -172,4 +172,4 @@ Any client that supports remote Streamable HTTP servers with OAuth works. [`exam
 
 ## Support
 
-hello@capturebatch.com · https://capturebatch.com/support
+hello@capturebatch.com · https://capturebatch.com/support?ref=github-readme

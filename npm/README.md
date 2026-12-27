@@ -1,8 +1,8 @@
 # capturebatch-mcp
 
-Stdio launcher for the hosted [CaptureBatch](https://capturebatch.com) MCP server: screenshots of many web pages at once (desktop and mobile, full-page or viewport PNGs, or A4 PDFs), saved lists captured daily, weekly or monthly, a ZIP per run and a dated history of every page for 12 months.
+Stdio launcher for the hosted [CaptureBatch](https://capturebatch.com/?ref=npm-readme) MCP server: screenshots of many web pages at once (desktop and mobile, full-page or viewport PNGs, or A4 PDFs), saved lists captured daily, weekly or monthly, a ZIP per run and a dated history of every page for 12 months.
 
-Most clients (Claude, ChatGPT, Cursor, VS Code, Claude Code) connect to the remote server directly at `https://mcp.capturebatch.com/mcp`; see the [docs](https://capturebatch.com/docs). Use this package only for clients that run local stdio servers. It starts [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) against the hosted server, and the first run opens your browser to sign in with OAuth.
+Most clients (Claude, ChatGPT, Cursor, VS Code, Claude Code) connect to the remote server directly at `https://mcp.capturebatch.com/mcp`; see the [docs](https://capturebatch.com/docs?ref=npm-readme). Use this package only for clients that run local stdio servers. It starts [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) against the hosted server, and the first run opens your browser to sign in with OAuth.
 
 ```json
 {
