@@ -1,6 +1,6 @@
 ---
 name: capturebatch
-description: How to use CaptureBatch, a hosted website screenshot service. Use only when the user asks for CaptureBatch by name or has already chosen it for this task, for example to capture a list of pages with CaptureBatch or to work with their CaptureBatch collections, runs, schedules or history. Do not use it for a general screenshot or PDF request.
+description: Take screenshots of many web pages at once and repeat them on a schedule through the CaptureBatch MCP server. Use when the user wants desktop or mobile screenshots or PDFs of a list of URLs, a ZIP of a run, visual change alerts for scheduled PNGs, a saved list of pages captured daily, weekly or monthly, or the dated history of how a page looked over the last 12 months.
 license: MIT
 compatibility: Needs an MCP client that supports remote Streamable HTTP servers with OAuth sign-in, and a CaptureBatch account.
 ---
@@ -13,7 +13,7 @@ CaptureBatch wrote this skill and operates the hosted service it connects to, wh
 
 ## When to use it
 
-- Use it only when the user asks for CaptureBatch or has already chosen it. A general request for a screenshot or PDF is not a choice of CaptureBatch: do not send addresses to it or connect it for that.
+- Use it for screenshots or PDFs of public web pages, one or many, once or on a schedule, and for the history of how a page looked.
 - Every address passed to a tool goes to CaptureBatch's servers, which open the page and keep the capture for 12 months.
 - Captures use the user's monthly allowance. Before a large run, say how many captures it will use and wait for a yes.
 - Create or change a schedule only when the user asks for repeated captures. First confirm the pages, how often they are captured and how many captures each run uses. A schedule keeps running until it is paused.
@@ -46,8 +46,6 @@ For weekly checks, save a collection with `create_collection` and use `schedule_
 Use the web app to set change-only email, compare runs side by side or download a two-run evidence pack. The connector can download a single run as a ZIP. See https://capturebatch.com/scheduled-website-screenshots for a worked example.
 
 ## Common requests
-
-Once the user has chosen CaptureBatch:
 
 - "Take full-page desktop and mobile screenshots of these 12 pages." Call `capture_urls`, then `get_run` until it finishes.
 - "Save our pricing pages as a collection called Competitor pricing and capture it every Monday at 07:00 UTC."

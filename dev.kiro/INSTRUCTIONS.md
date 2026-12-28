@@ -2,8 +2,6 @@
 
 This power takes screenshots of many public web pages at once, repeats them on a schedule and keeps a dated history of every page for 12 months. It connects to the hosted CaptureBatch MCP server. CaptureBatch publishes this power and operates that service.
 
-Use it only when the user asks for CaptureBatch or has already chosen it, not for a general screenshot or PDF request.
-
 ## What it covers
 
 - Desktop and mobile screenshots of a list of pages, as full-page or viewport PNGs or A4 PDFs

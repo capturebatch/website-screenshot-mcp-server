@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "capturebatch",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Take desktop and mobile screenshots of many public web pages at once, repeat them on a schedule, and look back through a dated 12-month history of every page.",
   "author": {
     "name": "CaptureBatch",

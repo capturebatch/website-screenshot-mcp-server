@@ -124,13 +124,15 @@ hermes mcp login capturebatch
 
 The plugin marks the server as untrusted, so by default Hermes asks you before a CaptureBatch tool runs. You can allow a tool for the rest of the chat or always, and Hermes does not ask if you have turned its approvals off.
 
+The [`hermes`](https://github.com/capturebatch/website-screenshot-mcp-server/tree/hermes) branch holds the version submitted to the Hermes plugin catalog. Its skill applies only when you ask for CaptureBatch or have already chosen it.
+
 ### The skill on its own
 
 ```sh
 npx skills add capturebatch/website-screenshot-mcp-server
 ```
 
-The skill tells an agent how to use the server's tools, so connect the server as well. It applies only when you ask for CaptureBatch or have already chosen it, not to every screenshot request.
+The skill tells an agent how to use the server's tools, so connect the server as well.
 
 ### Other MCP clients
 
