@@ -10,6 +10,8 @@
 
 Nothing to install, no API key and no code. Desktop and mobile, full-page or viewport PNGs, or A4 PDFs, and one ZIP per run.
 
+**Who runs it:** CaptureBatch publishes this repository, its plugins and its skill, and operates the hosted service they connect to.
+
 **This repository and its plugins are free (MIT).** The hosted server requires a CaptureBatch account. Start free with 50 captures a month and no card. The paid plan includes 2,000 captures for $29 a month plus any tax, charged at checkout when you subscribe and then monthly. Cancel anytime from Billing. No trial.
 
 - **Server URL:** `https://mcp.capturebatch.com/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
@@ -120,7 +122,7 @@ hermes plugins install capturebatch/website-screenshot-mcp-server
 hermes mcp login capturebatch
 ```
 
-Hermes asks you before each call that captures pages or changes a collection or schedule.
+The plugin marks the server as untrusted, so by default Hermes asks you before a CaptureBatch tool runs. You can allow a tool for the rest of the chat or always, and Hermes does not ask if you have turned its approvals off.
 
 ### The skill on its own
 
@@ -128,7 +130,7 @@ Hermes asks you before each call that captures pages or changes a collection or 
 npx skills add capturebatch/website-screenshot-mcp-server
 ```
 
-The skill tells an agent how to use the server's tools, so connect the server as well.
+The skill tells an agent how to use the server's tools, so connect the server as well. It applies only when you ask for CaptureBatch or have already chosen it, not to every screenshot request.
 
 ### Other MCP clients
 
